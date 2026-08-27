@@ -1,0 +1,50 @@
+App in Snap Customer Support Agent
+│
+├── app.py
+│   └── UI / API
+│
+├── agent.py
+│   └── Main orchestration
+│
+├── llm.py
+│   ├── intent detection
+│   ├── entity extraction
+│   └── response generation
+│
+├── rag.py
+│   ├── document loader
+│   ├── chunking
+│   ├── embeddings
+│   ├── vector index
+│   └── semantic retrieval
+│
+├── database.py
+│   ├── database connection
+│   ├── CRUD
+│   └── queries
+│
+├── models.py
+│   └── database models
+│
+├── schemas.py
+│   └── validation
+│
+├── tools.py
+│   ├── register complaint
+│   ├── check status
+│   ├── complaint history
+│   └── other database tools
+│
+├── conversation.py
+│   └── conversation/session state
+│
+├── data/
+│   ├── faqs/
+│   ├── policies/
+│   └── services/
+│
+└── customer_support.db
+    ├── customers
+    ├── complaints
+    ├── status_history
+    └── conversations
